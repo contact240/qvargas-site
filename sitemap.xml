@@ -2,8 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.qvargas.com/</loc></url>
 <url><loc>https://www.qvargas.com/analyses/</loc></url>
-<url><loc>https://www.qvargas.com/analyses/2026-11-03.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/2026-11-04.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/2026-11-05.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/2026-11-06.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/2026-11-07.html</loc></url>
@@ -49,18 +47,7 @@
 <url><loc>https://www.qvargas.com/analyses/2026-12-20.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/2026-12-21.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/2026-12-22.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-03-bod-glimt-lille.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-03-galatasaray-stuttgart.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-aek-athens-real-madrid.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-dortmund-real-betis.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-fenerbahce-liverpool.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-lens-como.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-porto-napoli.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-psv-club-brugge.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-rb-leipzig-man-city.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-rennes-olympiakos-piraeus.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-slavia-praha-arsenal.html</loc></url>
-<url><loc>https://www.qvargas.com/analyses/match/2026-11-04-viking-sabah.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/2026-12-26.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/match/2026-11-05-agf-aarhus-braga.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/match/2026-11-05-atalanta-bc-kairat.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/match/2026-11-05-benfica-lech-poznan.html</loc></url>
@@ -491,4 +478,16 @@
 <url><loc>https://www.qvargas.com/analyses/match/2026-12-21-trabzonspor-kocaelispor.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/match/2026-12-22-braga-academico-de-viseu.html</loc></url>
 <url><loc>https://www.qvargas.com/analyses/match/2026-12-22-sporting-lisbon-estoril.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-aston-villa-leeds-united.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-club-brugge-charleroi.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-everton-sunderland.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-fulham-brighton.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-hull-city-liverpool.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-ipswich-town-brentford.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-kv-kortrijk-cercle-brugge-ksv.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-leuven-westerlo.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-newcastle-man-city.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-raal-la-louviere-beveren.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-standard-liege-union-saint-gilloise.html</loc></url>
+<url><loc>https://www.qvargas.com/analyses/match/2026-12-26-tottenham-bournemouth.html</loc></url>
 </urlset>
